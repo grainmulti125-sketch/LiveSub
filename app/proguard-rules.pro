@@ -1,0 +1,4 @@
+-keepattributes *Annotation*, Signature
+-keep class com.livesub.feature.stt.WhisperCppBridge { *; }
+-keep class com.livesub.core.model.** { *; }
+-dontwarn com.google.mlkit.**
